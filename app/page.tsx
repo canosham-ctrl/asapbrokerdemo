@@ -285,7 +285,7 @@ Total Payouts
   <li>
   ✓ Trading Instruments: 36 currency pairs, Metals, Cryptocurrencies
   </li>
-  <li>✓ Minimum deposit: 1,000 USD / 1,000 EUR</li>
+  <li>✓ Minimum deposit: 200 USD / 200 EUR</li>
   <li>✓ Spread: Floating from 1.3 pips</li>
   <li>✓ Maximum leverage: 1:2000</li>
   <li>✓ Return on Investment: 10%</li>
