@@ -40,7 +40,7 @@ export default function RootLayout({
 
         </Opencontextprovider>
         <div style={{ position: 'fixed', bottom: '40px', right: '20px', zIndex: '1000' }}>
-          <Link href='https://wa.me/+17707568701' target="_blank">
+          <Link href='https://wa.me/+12025036022' target="_blank">
   <Image src={Whatsapp} alt='' width='50' height='50' />
           </Link>
 </div>
