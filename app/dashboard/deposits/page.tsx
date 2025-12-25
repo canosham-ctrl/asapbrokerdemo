@@ -18,13 +18,14 @@ interface CopiedState {
   btc: boolean;
   eth: boolean;
   usdt: boolean;
+  sol: boolean;
 }
 
 export default function DepositPage() {
   const router = useRouter();
   const { user, setUser } = useUser(); // Assumes useUser returns { user: IUser, setUser: (user: IUser) => void }
   const [error, setError] = useState<string>('');
-  const [copied, setCopied] = useState<CopiedState>({ btc: false, eth: false, usdt: false });
+  const [copied, setCopied] = useState<CopiedState>({ btc: false, eth: false, usdt: false, sol:false });
   const [file, setFile] = useState<File | null>(null);
   const [cryptoType, setCryptoType] = useState<string>('BTC');
   const [uploadStatus, setUploadStatus] = useState<string>('');
@@ -193,7 +194,7 @@ export default function DepositPage() {
         Deposit Cryptocurrency
       </h1>
       <p className="text-sm text-gray-400 mt-2">
-        Send BTC, ETH, or USDT to the wallet addresses below. Upload a screenshot of your payment confirmation to verify your deposit.
+        Send BTC, ETH, USDT or Sol to the wallet addresses below. Upload a screenshot of your payment confirmation to verify your deposit.
       </p>
     </div>
 
@@ -203,7 +204,7 @@ export default function DepositPage() {
         Wallet Addresses
       </h2>
       <div className="space-y-4">
-        {(['btc', 'eth', 'usdt'] as const).map((type) => (
+        {(['btc', 'eth', 'usdt','sol'] as const).map((type) => (
           <div key={type} className="flex items-center gap-x-4">
             <div className="flex-1">
               <label className="text-sm font-medium text-gray-200">
