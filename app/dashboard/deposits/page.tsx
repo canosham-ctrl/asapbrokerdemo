@@ -35,6 +35,7 @@ export default function DepositPage() {
     btc: 'bc1q7fjzx2kjya4zvwmkuv43er4rn3a20sllwjcp40',
     eth: '0xe06fd676414e98b6c3d2debd0b5bae0a7abd74ec',
     usdt: 'TFBampjZFHahKTgUiXnvjkr7Lw9hpUrrqp',
+    sol: 'DkQmFJSjaV54bdvGT63RUzWgGofqgxpsRCv2rVtQc6tX'
   };
 
   useEffect(() => {
