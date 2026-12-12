@@ -251,7 +251,7 @@ if(user.eth){
 
 <div className="flex items-center px-5 py-3">
     <Image  src={Logo} alt=''/>
-    <header className="font-semibold">ELITE TRADING HUB</header>
+    <header className="font-semibold"><Link href='/'>ELITE TRADING HUB</Link></header>
 
     
 </div>
@@ -259,7 +259,10 @@ if(user.eth){
 
 
 </nav>
-<div className="flex flex-row-reverse gap-x-10 p-4 bg-[#202020]">
+<div className="flex flex-row-reverse gap-x-8 p-4 bg-[#202020]">
+  <Link className="text-red-600 font-semibold hover:text-gray-300" href='/'>
+          Logout
+  </Link>
     <Avatar>
   <AvatarFallback className="text-white font-bold">{user?user.firstname[0].toUpperCase()+user.lastname[0].toUpperCase():''}</AvatarFallback>
 </Avatar>
