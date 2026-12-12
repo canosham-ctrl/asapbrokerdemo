@@ -260,7 +260,7 @@ if(user.eth){
 
 </nav>
 <div className="flex flex-row-reverse gap-x-8 p-4 bg-[#202020]">
-  <Link className="text-red-600 font-semibold hover:text-gray-300" href='/'>
+  <Link className="text-red-600 font-semibold mt-1 hover:text-gray-300" href='/'>
           Logout
   </Link>
     <Avatar>
