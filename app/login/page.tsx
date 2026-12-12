@@ -61,11 +61,7 @@ export default function Login(){
       }
     }
    // check for cookies
-    useEffect(()=>{
-      if(Cookies.get("User")){
-          router.push('/dashboard');
-      }
-  })
+   
   
     
 
